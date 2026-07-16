@@ -1,0 +1,16 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#07111F"/>
+  <g opacity=".12" stroke="#7BA5FF"><path d="M0 90H1200M0 180H1200M0 270H1200M0 360H1200M0 450H1200M0 540H1200M120 0V630M240 0V630M360 0V630M480 0V630M600 0V630M720 0V630M840 0V630M960 0V630M1080 0V630"/></g>
+  <circle cx="1006" cy="104" r="295" fill="url(#a)" fill-opacity=".42"/>
+  <circle cx="919" cy="520" r="260" fill="url(#b)" fill-opacity=".26"/>
+  <rect x="78" y="70" width="64" height="64" rx="18" fill="white"/>
+  <path d="M110 86C96 86 86 97 86 111C86 131 110 147 110 147C110 147 134 131 134 111C134 97 124 86 110 86Z" fill="#2563EB"/>
+  <circle cx="110" cy="111" r="8" fill="white"/>
+  <text x="162" y="112" fill="white" font-family="Arial, sans-serif" font-size="30" font-weight="700">CivicMapTrack</text>
+  <text x="80" y="276" fill="white" font-family="Arial, sans-serif" font-size="74" font-weight="700" letter-spacing="-3">Civic issues,</text>
+  <text x="80" y="359" fill="#6E9BFF" font-family="Arial, sans-serif" font-size="74" font-weight="700" letter-spacing="-3">mapped to action.</text>
+  <text x="84" y="422" fill="#A8B7CC" font-family="Arial, sans-serif" font-size="23">Mobile reporting · GIS intelligence · Accountable resolution</text>
+  <rect x="80" y="484" width="268" height="54" rx="27" fill="#2563EB"/>
+  <text x="115" y="519" fill="white" font-family="Arial, sans-serif" font-size="17" font-weight="700">Explore the platform →</text>
+  <defs><radialGradient id="a"><stop stop-color="#2563EB"/><stop offset="1" stop-color="#2563EB" stop-opacity="0"/></radialGradient><radialGradient id="b"><stop stop-color="#10B981"/><stop offset="1" stop-color="#10B981" stop-opacity="0"/></radialGradient></defs>
+</svg>
